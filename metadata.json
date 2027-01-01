@@ -1,0 +1,6 @@
+{
+  "name": "365 Topic Engine",
+  "description": "A clean, dark-mode daily topic generator powered by Gemini that picks a non-repeating idea from tech, science, history, psychology, or design with a hook, 3-bullet explanation, analogy, and social post formatter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
